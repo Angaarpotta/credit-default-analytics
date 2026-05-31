@@ -1,0 +1,12 @@
+{
+  "roc_auc": 0.7507807018098376,
+  "precision_default": 0.3548387096774194,
+  "recall_default": 0.6979695431472082,
+  "f1_default": 0.4704875962360992,
+  "accuracy": 0.6905,
+  "cv_auc": {
+    "logreg": 0.7409094069826981,
+    "gb": 0.7344466499358371
+  },
+  "selected_model": "logreg"
+}

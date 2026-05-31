@@ -1,0 +1,7 @@
+{
+  "selected_model": "logreg",
+  "test_roc_auc": 0.7508,
+  "optimal_threshold": 0.52,
+  "max_expected_profit": 548000.0,
+  "top_segment": 3
+}
